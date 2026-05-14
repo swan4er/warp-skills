@@ -5,7 +5,7 @@
 ## Что внутри
 
 ```
-portable-skills/
+warp-skills/
 ├── spec-driven-implementation/   ← дирижёр процесса
 ├── write-product-spec/           ← PRODUCT.md: как должно работать
 ├── write-tech-spec/              ← TECH.md: как это реализовать
@@ -20,7 +20,7 @@ portable-skills/
 Скопируйте папки в `.claude/skills/` своего репозитория (или в `~/.claude/skills/`, если хотите глобально для всех проектов):
 
 ```bash
-cp -R portable-skills/* /path/to/your-repo/.claude/skills/
+cp -R warp-skills/* /path/to/your-repo/.claude/skills/
 ```
 
 После этого Claude Code сам подхватит описание каждого скилла и будет вызывать его по триггерным словам в ваших запросах. Никакой регистрации не нужно — он сканирует папку при старте.
